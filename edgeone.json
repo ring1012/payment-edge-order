@@ -1,7 +1,7 @@
 {
   "headers": [
     {
-      "source": "/payment-console",
+      "source": "/xo",
       "headers": [
         {
           "key": "Cache-Control",

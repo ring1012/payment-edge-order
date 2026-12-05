@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
       {
         // The console is server-rendered, but browsers may reuse the rendered
         // page for six hours without asking the server again.
-        source: "/payment-console",
+        source: "/xo",
         headers: [
           { key: "Cache-Control", value: "private, max-age=21600" },
         ],
