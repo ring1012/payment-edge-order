@@ -20,13 +20,14 @@ const Header = () => {
     { href: '/streaming', label: 'Streaming' },
     { href: '/node-functions', label: 'Node Functions' },
     { href: '/edge-functions', label: 'Edge Functions' },
+    { href: '/xo', label: 'Payment Console' },
   ]
 
   return (
     <header className="w-full bg-gray-900/50 backdrop-blur-sm border-b border-gray-800">
       <div className="container mx-auto px-4 py-4">
         {/* Desktop Layout */}
-        <div className="hidden lg:flex items-center justify-between relative">
+        <div className="hidden xl:flex items-center justify-between relative">
           <a href="https://pages.edgeone.ai" target="_blank" rel="noopener noreferrer">
             <div className="flex items-center space-x-3">
               <div className="w-6 h-6 rounded-full flex items-center justify-center">
@@ -81,7 +82,7 @@ const Header = () => {
         </div>
 
         {/* Mobile Layout */}
-        <div className="lg:hidden flex items-center justify-between">
+        <div className="xl:hidden flex items-center justify-between">
           <a href="/" target="_blank" rel="noopener noreferrer">
             <div className="flex items-center space-x-2">
               <div className="w-5 h-5 rounded-full flex items-center justify-center">
@@ -139,7 +140,7 @@ const Header = () => {
 
         {/* Mobile Menu Dropdown */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden mt-4 pb-4 border-t border-gray-800">
+          <div className="xl:hidden mt-4 pb-4 border-t border-gray-800">
             <div className="flex flex-col space-y-2 pt-4">
               {navigationItems.map((item) => (
                 <Link
